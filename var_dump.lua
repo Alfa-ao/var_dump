@@ -126,7 +126,7 @@ else
 end
 --------------------------------------------------------------------------------
 -- Если появился тип TWidget
-local ENABLE_TWIDGET = type( rawget( _G, "IsTWidget" ) ) == "function"
+local ENABLE_TWIDGET = type( mainForm ) == "table"
 --------------------------------------------------------------------------------
 -- Безопасная проверка того, что таблица является зарегистрированным TWidget
 local function IsSafeTWidget( val )
@@ -473,6 +473,7 @@ local typesResourceId = {
     [ "AbilityId" ] = true, -- avatar.GetAbilityInfo
     [ "ActionGroupId" ] = true, -- GetInfo
     [ "AliasVisObjectId" ] = true, -- Available only in internal (not UserAddon).
+    [ "BannerId" ] = true, -- GetInfo
     [ "BattlegroundMarkId" ] = true, -- GetInfo
     [ "BillingBonusId" ] = true,
     [ "BuffId" ] = true,
@@ -517,6 +518,7 @@ local typesResourceId = {
     [ "TeleportMasterId" ] = true, -- 
     [ "TextureId" ] = true, -- common.GetTextureInfo
     [ "TimeTableId" ] = true, -- GetInfo
+    [ "TitleId" ] = true, -- GetInfo
     [ "TutorialCategoryId" ] = true, -- 
     [ "TutorialId" ] = true, -- 
     [ "UITextureId" ] = true, -- Available only in internal (not UserAddon).
