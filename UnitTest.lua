@@ -203,12 +203,12 @@ common.LogInfo("common", "type=" .. type(cache) .. " apitype=" .. apitype(cache)
 --------------------------------------------------------------------------------
 --- @type test
 --------------------------------------------------------------------------------
-var_dump( avatar.GetRegaliaList( ENUM_PLAYER_REGALIA_BANNER ) )
+--var_dump( avatar.GetRegaliaList( ENUM_PLAYER_REGALIA_BANNER ) )
 
 --------------------------------------------------------------------------------
 --- @type test
 --------------------------------------------------------------------------------
-var_dump( avatar.GetRegaliaList( ENUM_PLAYER_REGALIA_PORTRAIT ) )
+--var_dump( avatar.GetRegaliaList( ENUM_PLAYER_REGALIA_PORTRAIT ) )
 
 
 
