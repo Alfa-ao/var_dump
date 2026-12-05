@@ -126,7 +126,7 @@ else
 end
 --------------------------------------------------------------------------------
 -- Если появился тип TWidget
-local ENABLE_TWIDGET = type( mainForm ) == "table"
+local ENABLE_TWIDGET = type( rawget( _G, "IsTWidget" ) ) == "function"
 --------------------------------------------------------------------------------
 -- Безопасная проверка того, что таблица является зарегистрированным TWidget
 local function IsSafeTWidget( val )
