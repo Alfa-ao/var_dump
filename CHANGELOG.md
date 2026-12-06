@@ -4,6 +4,25 @@
 
 
 
+## [v1.5.3](https://github.com/Alfa-ao/var_dump/releases/tag/v1.5.3)
+
+- Обновлено определение таблицы `WidgetPlacementLua`. Опциональные поля:
+    ```lua
+    minSizeX = { "number" }, minSizeY = { "number" },
+    maxSizeX = { "number" }, maxSizeY = { "number" },
+    ```
+
+- Добавлены ресурсные типы:
+    - AuctionId
+    - BannerId
+    - GuildFlagId
+    - GuildRankId
+    - NavigationLinkId
+    - PortraitId
+    - TitleId
+
+
+
 ## [v1.5.2.7](https://github.com/Alfa-ao/var_dump/releases/tag/v1.5.2.7)
 
 ### Changed

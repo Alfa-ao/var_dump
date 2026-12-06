@@ -62,16 +62,29 @@ Global( "__CONFIG_VAR_DUMP", {
 ```lua
 -- table(WidgetPlacementLua:N) { ... }
 -- table(Color:N) { ... }
-var_dump( widget:GetPlacementPlain(), { r = 1, g = 0, b = 0, a = 0.2 } )
+var_dump( {
+    alignX = 0, alignY = 0,
+    highPosX = 0, highPosY = 0,
+    posX = 0, posY = 0,
+    sizeX = 0, sizeY = 0,
+    sizingX = 0, sizingY = 0,
+    minSizeX = 0, minSizeY = 0,
+    maxSizeX = 0, maxSizeY = 0,
+}, 
+{ r = 1, g = 0, b = 0, a = 0.2 } )
 ```
 
 ```lua
 ======================BEGIN======================
-table(WidgetPlacementLua:10) {
-    ["alignX"] => number(WIDGET_ALIGN_BOTH(3))
-    ["alignY"] => number(WIDGET_ALIGN_BOTH(3))
+table(WidgetPlacementLua:14) {
+    ["alignX"] => number(WIDGET_ALIGN_LOW(0))
+    ["alignY"] => number(WIDGET_ALIGN_LOW(0))
     ["highPosX"] => number(0)
     ["highPosY"] => number(0)
+    ["maxSizeX"] => number(0)
+    ["maxSizeY"] => number(0)
+    ["minSizeX"] => number(0)
+    ["minSizeY"] => number(0)
     ["posX"] => number(0)
     ["posY"] => number(0)
     ["sizeX"] => number(0)

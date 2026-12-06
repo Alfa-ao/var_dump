@@ -210,6 +210,20 @@ common.LogInfo("common", "type=" .. type(cache) .. " apitype=" .. apitype(cache)
 --------------------------------------------------------------------------------
 --var_dump( avatar.GetRegaliaList( ENUM_PLAYER_REGALIA_PORTRAIT ) )
 
+--------------------------------------------------------------------------------
+--- @type GuildRankId
+--------------------------------------------------------------------------------
+--var_dump( guild.GetRank( guild.GetAvatarMemberId() ) )
+
+--[[ var_dump( {
+    alignX = 0, alignY = 0,
+    highPosX = 0, highPosY = 0,
+    posX = 0, posY = 0,
+    sizeX = 0, sizeY = 0,
+    sizingX = 0, sizingY = 0,
+    minSizeX = 0, minSizeY = 0,
+    maxSizeX = 0, maxSizeY = 0,
+} ) ]]
 
 
 --[[ common.RegisterEventHandler( function()
