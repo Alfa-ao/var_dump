@@ -986,7 +986,7 @@ function var_dump( ... )
         table.insert( results, result )
     end
     
-    local info = "<<< Debug info var_dump >>>\n" ..
+    local info = string.format( "<<< Debug info var_dump [%d] >>>\n", common.GetMks() ) ..
         ( __CONFIG_VAR_DUMP.DEBUG.disableBacktrace and "" or ( debug_backtrace() .. "\n" ) ) ..
         "======================BEGIN======================\n" ..
         table.concat( results, "\n----------------------\n" ) .. "\n" ..
